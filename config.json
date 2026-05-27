@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploadervync",
+        "uuid": 1784820,
+        "checksum": "xiar2v"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
